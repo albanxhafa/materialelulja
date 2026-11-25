@@ -109,3 +109,7 @@ Makita, Wolfcraft, Hoegert, Ingco, Tolsen, Total, Knipex, Gewiss, ABB, Horoz, Pe
 ## Deployment
 
 Deployed automatikisht ne GitHub Pages nepermjet GitHub Actions (`.github/workflows/deploy.yml`). Push ne `main` branch trigeron build + deploy.
+
+### Katalogët e miratuar (nëntor 2026)
+
+Faqet e katalogëve dhe të produkteve redaktohen te `site/approved/<kategoria>/index.html`; regjistri `site/pages.js` i përdor automatikisht në dev dhe build. Kryefaqja mbetet te `index.html`. Fotot dhe stilet e katalogëve ndodhen te `public/assets/*-katalog/` dhe `public/assets/paint-gallery/`. Color Studio dhe projektet vazhdojnë të gjenerohen nga modulet ekzistuese.

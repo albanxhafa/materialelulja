@@ -1,0 +1,9 @@
+.paint-gallery{margin:0;min-width:0;align-self:center;background:white;padding:clamp(12px,2vw,28px)}
+.paint-feature{width:100%;height:clamp(220px,31vw,364px);object-fit:contain}
+.paint-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0;text-align:center;font-size:14px;font-weight:650}
+.paint-controls button{flex:none;border:1px solid #ddd;border-radius:50%;width:44px;height:44px;font-size:24px}
+.paint-strip{display:flex;overflow-x:auto;gap:6px;padding:3px;position:relative}
+.paint-strip button{flex:none;width:52px;height:60px;border:1px solid #ddd;border-radius:6px;padding:4px;background:white}
+.paint-strip img{width:100%;height:100%;object-fit:contain}
+.paint-strip button[aria-pressed=true]{border:2px solid #b14812}
+.paint-gallery button{cursor:pointer}

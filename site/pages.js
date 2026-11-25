@@ -1,3 +1,4 @@
+import { existsSync, readFileSync } from "node:fs";
 // Page registry: every generated page, its URL, its output file and its sitemap settings.
 // Add a page here and it is served in dev, built to dist/ and listed in sitemap.xml.
 
@@ -22,6 +23,12 @@ export const PAGES = [
   { path: "/wolfcraft/", render: () => renderBrand(WOLFCRAFT), priority: 0.7, changefreq: "monthly" },
   { path: "/404.html", render: renderNotFound, sitemap: false },
 ].map((p) => ({ ...p, file: p.path.endsWith("/") ? `${p.path.slice(1)}index.html` : p.path.slice(1) }));
+
+// Approved category pages are editable HTML source and share the standard Vite build.
+for (const page of PAGES) {
+  const approved = new URL(`./approved/${page.file}`, import.meta.url);
+  if (existsSync(approved)) page.render = () => readFileSync(approved, "utf8");
+}
 
 // Partials injected into the hand-written index.html.
 export const PARTIALS = {

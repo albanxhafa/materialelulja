@@ -1,0 +1,13 @@
+.catalog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:clamp(8px,1.5vw,20px)}
+.catalog-heading{scroll-margin-top:6rem;font-weight:700;font-size:1.45rem;margin:2.25rem 0 1rem}
+#katalogu{scroll-margin-top:4rem}
+.catalog-card{min-width:0;border:1px solid #e4e4e7;background:white;border-radius:16px;padding:12px;color:#18181b;display:block}
+.catalog-card:hover,.catalog-card:focus-visible{border-color:#c28545}
+.catalog-card img{width:100%;height:clamp(135px,16vw,200px);object-fit:contain}
+.catalog-card span{display:block;font-weight:600;font-size:.875rem;margin-top:12px;line-height:1.4}
+.catalog-links{display:flex;gap:8px;flex-wrap:wrap}
+.catalog-links a{border:1px solid #ddd;border-radius:99px;padding:8px 14px;font-weight:600;font-size:.875rem}
+.catalog-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:5%;background:white}
+@media(max-width:520px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.catalog-card{display:flex;flex-direction:column}.catalog-card p{font-size:.85rem;line-height:1.5;color:#52525b;margin:8px 0 12px}.catalog-card .paint-price{margin-top:auto;padding:10px 0 3px;font-size:.84rem;font-weight:700;color:#166534}.paint-price:hover{text-decoration:underline}
